@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al-Shaan Travels — Fleet Gallery</title>
+
+
+    <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
+    <meta name="description"
+        content="Explore our premium fleet of vehicles — Innova, Hycross, Swift Dzire, Tempo Traveller, Urbania, and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.1/dist/feather.min.js"></script>
+    <style>
+        /* ============================================================
+           GLOBAL RESET & BASE
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f6f3ef;
+            color: #1e1b16;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            background: none;
+            color: inherit;
+        }
+
+        ::selection {
+            background: #b85c3a;
+            color: #f6f3ef;
+        }
+
+        /* ============================================================
+           SCROLLBAR
+           ============================================================ */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #e8e2da;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #b85c3a;
+            border-radius: 3px;
+        }
+
+        /* ============================================================
+           UTILITY
+           ============================================================ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 72px 0;
+        }
+
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 100px 0;
+            }
+        }
+
+        .accent-color {
+            color: #b85c3a;
+        }
+
+        .section-label {
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #b85c3a;
+            font-weight: 600;
+            margin-bottom: 8px;
+            opacity: 0.7;
+        }
+
+        .section-title {
+            font-family: 'Instrument Serif', serif;
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            font-weight: 400;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+        }
+
+        .section-sub {
+            font-size: clamp(1rem, 1.3vw, 1.15rem);
+            color: rgba(30, 27, 22, 0.65);
+            max-width: 560px;
+            margin-top: 12px;
+            font-weight: 400;
+            line-height: 1.7;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ============================================================
+           BUTTONS
+           ============================================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            letter-spacing: 0.01em;
+            border: 1.5px solid transparent;
+            background: transparent;
+            color: #1e1b16;
+        }
+
+        .btn-primary {
+            background: #b85c3a;
+            color: #f6f3ef;
+            border-color: #b85c3a;
+        }
+
+        .btn-primary:hover {
+            background: #9e4d2e;
+            border-color: #9e4d2e;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(184, 92, 58, 0.25);
+        }
+
+        .btn-outline {
+            border-color: rgba(30, 27, 22, 0.15);
+            color: #1e1b16;
+        }
+
+        .btn-outline:hover {
+            border-color: #b85c3a;
+            background: rgba(184, 92, 58, 0.04);
+            transform: translateY(-2px);
+        }
+
+        .btn-sm {
+            padding: 8px 18px;
+            font-size: 0.8rem;
+        }
+
+        /* ============================================================
+           NAVIGATION
+           ============================================================ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: all 0.4s ease;
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(246, 243, 239, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(30, 27, 22, 0.04);
+            padding: 10px 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-logo span {
+            color: #b85c3a;
+        }
+
+        .nav-logo small {
+            font-size: 0.55rem;
+            font-weight: 400;
+            color: rgba(30, 27, 22, 0.4);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-left: 4px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .nav-logo-img {
+            height: 50px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+            transition: height 0.4s ease;
+        }
+
+        .navbar.scrolled .nav-logo-img {
+            height: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-logo-img {
+                height: 42px;
+            }
+
+            .navbar.scrolled .nav-logo-img {
+                height: 36px;
+            }
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: rgba(30, 27, 22, 0.6);
+            transition: color 0.3s;
+            letter-spacing: 0.02em;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #b85c3a;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: #b85c3a;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .nav-cta {
+                display: inline-flex;
+            }
+        }
+
+        .nav-mobile-toggle {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            padding: 4px;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 1.5px;
+            background: #1e1b16;
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        @media (min-width: 768px) {
+            .nav-mobile-toggle {
+                display: none;
+            }
+        }
+
+        .nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(246, 243, 239, 0.98);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .nav-overlay.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .nav-overlay a {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.8rem;
+            color: rgba(30, 27, 22, 0.7);
+            transition: color 0.3s;
+        }
+
+        .nav-overlay a:hover {
+            color: #b85c3a;
+        }
+
+        .nav-overlay .close-btn {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 1.6rem;
+            color: #1e1b16;
+            background: none;
+            border: none;
+            cursor: pointer;
+            opacity: 0.5;
+        }
+
+        /* ============================================================
+           PAGE HERO
+           ============================================================ */
+        .page-hero {
+            padding: 140px 0 60px;
+            background: #e8e2da;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -10%;
+            transform: translateY(-50%);
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(184, 92, 58, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .page-hero .section-title {
+            font-size: clamp(2.8rem, 7vw, 4.5rem);
+        }
+
+        /* ============================================================
+           GALLERY FILTERS
+           ============================================================ */
+        .gallery-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 12px;
+            justify-content: center;
+            margin-top: 40px;
+            margin-bottom: 8px;
+        }
+
+        .filter-btn {
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            border: 1px solid rgba(30, 27, 22, 0.10);
+            color: rgba(30, 27, 22, 0.5);
+            transition: all 0.3s ease;
+            background: transparent;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .filter-btn:hover {
+            border-color: #b85c3a;
+            color: #b85c3a;
+        }
+
+        .filter-btn.active {
+            background: #b85c3a;
+            color: #f6f3ef;
+            border-color: #b85c3a;
+        }
+
+        /* ============================================================
+           GALLERY GRID
+           ============================================================ */
+        .gallery-section {
+            background: #f6f3ef;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        @media (min-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 24px;
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            background: #ffffff;
+            border: 1px solid rgba(30, 27, 22, 0.04);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            aspect-ratio: 4 / 3;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-4px);
+            border-color: rgba(184, 92, 58, 0.08);
+            box-shadow: 0 8px 24px rgba(30, 27, 22, 0.04);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.04);
+        }
+
+        .gallery-item .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 14px;
+            background: linear-gradient(transparent, rgba(30, 27, 22, 0.6) 60%);
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+
+        .gallery-item .overlay .cat {
+            font-size: 0.7rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .gallery-item .overlay .icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            border: 1px solid rgba(255, 255, 255, 0.10);
+        }
+
+        .gallery-item .overlay .icon svg {
+            stroke: #fff;
+        }
+
+        /* ============================================================
+           LIGHTBOX
+           ============================================================ */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(30, 27, 22, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+            padding: 40px;
+        }
+
+        .lightbox.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 900px;
+            width: 100%;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-content img {
+            width: 100%;
+            height: auto;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .lightbox-content .caption {
+            margin-top: 16px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            text-align: center;
+            font-weight: 400;
+        }
+
+        .lightbox-content .caption strong {
+            color: #fff;
+            font-weight: 500;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -48px;
+            right: 0;
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: color 0.3s;
+            line-height: 1;
+        }
+
+        .lightbox-close:hover {
+            color: #fff;
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.5);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            backdrop-filter: blur(4px);
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255, 255, 255, 0.12);
+            color: #fff;
+        }
+
+        .lightbox-nav.prev {
+            left: -60px;
+        }
+
+        .lightbox-nav.next {
+            right: -60px;
+        }
+
+        @media (max-width: 768px) {
+            .lightbox-nav {
+                width: 36px;
+                height: 36px;
+                font-size: 0.9rem;
+            }
+
+            .lightbox-nav.prev {
+                left: 8px;
+            }
+
+            .lightbox-nav.next {
+                right: 8px;
+            }
+
+            .lightbox {
+                padding: 20px;
+            }
+
+            .lightbox-content img {
+                max-height: 70vh;
+            }
+
+            .lightbox-close {
+                top: -40px;
+                font-size: 1.4rem;
+            }
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            background: #e8e2da;
+            padding: 24px 0;
+            border-top: 1px solid rgba(30, 27, 22, 0.04);
+            text-align: center;
+        }
+
+        .footer .brand {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #1e1b16;
+        }
+
+        .footer .brand span {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 16px;
+            margin-top: 4px;
+            font-size: 0.65rem;
+        }
+
+        .footer .contact-links a {
+            color: rgba(30, 27, 22, 0.4);
+            transition: color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .footer .contact-links a:hover {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links a i {
+            font-size: 0.65rem;
+        }
+
+        @media (max-width: 480px) {
+            .footer .contact-links {
+                flex-direction: column;
+                gap: 3px;
+            }
+        }
+
+        /* ============================================================
+           RESPONSIVE
+           ============================================================ */
+        @media (max-width: 480px) {
+            .section-padding {
+                padding: 48px 0;
+            }
+
+            .page-hero {
+                padding: 120px 0 40px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+
+            .gallery-filters {
+                gap: 6px 8px;
+            }
+
+            .filter-btn {
+                font-size: 0.65rem;
+                padding: 4px 12px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 8px;
+            }
+        }
+
+        /* ============================================================
+           REDUCED MOTION
+           ============================================================ */
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .gallery-item:hover {
+                transform: none !important;
+            }
+
+            .gallery-item:hover img {
+                transform: none !important;
+            }
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            background: #e8e2da;
+            padding: 20px 0;
+            border-top: 1px solid rgba(30, 27, 22, 0.04);
+            text-align: center;
+            color: #b85c3a;
+        }
+
+        .footer .brand {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #1e1b16;
+        }
+
+        .footer .brand span {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 16px;
+            margin-top: 4px;
+            font-size: 0.65rem;
+        }
+
+        .footer .contact-links a {
+            color: rgba(30, 27, 22, 0.4);
+            transition: color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .footer .contact-links a:hover {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links a i {
+            font-size: 0.65rem;
+        }
+            @keyframes pulseLoader { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    </style>
+</head>
+
+<body>
+
+    <!-- AST Loader -->
+    <div id="ast-loader" style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
+        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;" fetchpriority="high">
+    </div>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Al-Shaan Travels Home">
+                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img" fetchpriority="high" />
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Enquire</a>
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Overlay -->
+    <div class="nav-overlay" id="navOverlay" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <button class="close-btn" id="navClose" aria-label="Close navigation">✕</button>
+        <a href="index.html" class="nav-link-mobile">Home</a>
+        <a href="packages.html" class="nav-link-mobile">Packages</a>
+        <a href="gallery.html" class="nav-link-mobile">Gallery</a>
+        <a href="about.html" class="nav-link-mobile">About</a>
+        <a href="contact.html" class="nav-link-mobile">Contact</a>
+        <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+    </div>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" id="page-hero">
+        <div class="container">
+            <div class="section-label">✦ Our Fleet</div>
+            <h1 class="section-title">Gallery <span class="accent-color">Showcase</span></h1>
+            <p class="section-sub">
+                Explore our premium fleet of vehicles — from executive sedans to group travellers,
+                each maintained to the highest standards of safety and comfort.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+
+            <!-- Filter Buttons Removed -->
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Images will be injected by JavaScript -->
+            </div>
+
+            <!-- Empty state (hidden by default) -->
+            <div id="noResults" style="display:none; text-align:center; padding:40px 0; color:rgba(30,27,22,0.4);">
+                <i data-feather="image"
+                    style="width:48px;height:48px;stroke:currentColor;margin-bottom:12px;display:block;margin-left:auto;margin-right:auto;"></i>
+                <p style="font-size:1rem;">No images found in this category.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================================================
+    LIGHTBOX
+    ============================================================ -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">✕</button>
+            <img id="lightboxImg" src="" alt="Fleet image" />
+            <div class="caption" id="lightboxCaption"></div>
+            <button class="lightbox-nav prev" id="lightboxPrev">‹</button>
+            <button class="lightbox-nav next" id="lightboxNext">›</button>
+        </div>
+    </div>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="brand">AL-SHAAN <span>TRAVELS</span></div>
+            <div class="contact-links">
+                <a href="tel:+919176263786"><i class="fas fa-phone"></i> 9176263786</a>
+                <a href="tel:+919150708877"><i class="fas fa-phone"></i> 9150708877</a>
+                <a href="#" onclick="window.openAlShaanMail({ event: event })"><i class="fas fa-envelope"></i>
+                    astshafi@gmail.com</a>
+                <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
+                    WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+    SCRIPTS
+    ============================================================ -->
+    <script src="mailrouting.js"></script>
+    <script>
+        // ============================================================
+        // GALLERY DATA
+        // ============================================================
+        const galleryData = [];
+        for (let i = 1; i <= 22; i++) {
+            galleryData.push({
+                id: i,
+                category: 'all',
+                categoryLabel: 'Gallery Image ' + i,
+                src: `img-src/Gallery-img-src/${i}.png`,
+                alt: `Al-Shaan Premium Fleet ${i}`
+            });
+        }
+
+        // ============================================================
+        // RENDER GALLERY
+        // ============================================================
+        const grid = document.getElementById('galleryGrid');
+        const noResults = document.getElementById('noResults');
+        let lightboxImages = [];
+        let currentIndex = 0;
+
+        function renderGallery() {
+            lightboxImages = galleryData;
+
+            if (galleryData.length === 0) {
+                grid.innerHTML = '';
+                noResults.style.display = 'block';
+                return;
+            }
+            noResults.style.display = 'none';
+
+            let html = '';
+            galleryData.forEach((item, index) => {
+                html += `
+                    <div class="gallery-item" data-id="${item.id}" data-index="${index}">
+                        <img src="${item.src}" alt="${item.alt}" loading="lazy" />
+                        <div class="overlay">
+                            <span class="cat">${item.categoryLabel}</span>
+                            <span class="icon"><i data-feather="maximize-2" style="width:14px;height:14px;"></i></span>
+                        </div>
+                    </div>
+                `;
+            });
+            grid.innerHTML = html;
+            if (typeof feather !== 'undefined') feather.replace();
+
+            // Attach click events for lightbox
+            document.querySelectorAll('.gallery-item').forEach(el => {
+                el.addEventListener('click', function () {
+                    const idx = parseInt(this.dataset.index);
+                    openLightbox(idx);
+                });
+            });
+        }
+
+        // Filter functionality removed as per requested generic grid layout.
+
+        // ============================================================
+        // LIGHTBOX
+        // ============================================================
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxPrev = document.getElementById('lightboxPrev');
+        const lightboxNext = document.getElementById('lightboxNext');
+
+        function openLightbox(index) {
+            currentIndex = index;
+            updateLightbox();
+            lightbox.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function updateLightbox() {
+            const item = lightboxImages[currentIndex];
+            if (item) {
+                lightboxImg.src = item.src;
+                lightboxImg.alt = item.alt;
+                lightboxCaption.innerHTML = `<strong>${item.categoryLabel}</strong> — ${item.alt}`;
+            }
+        }
+
+        function prevImage() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateLightbox();
+            }
+        }
+
+        function nextImage() {
+            if (currentIndex < lightboxImages.length - 1) {
+                currentIndex++;
+                updateLightbox();
+            }
+        }
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightboxPrev.addEventListener('click', prevImage);
+        lightboxNext.addEventListener('click', nextImage);
+
+        // Keyboard controls
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') prevImage();
+            if (e.key === 'ArrowRight') nextImage();
+        });
+
+        // Click outside image to close
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        // ============================================================
+        // INITIAL RENDER
+        // ============================================================
+        renderGallery('all');
+
+        // ============================================================
+        // NAV SCROLL
+        // ============================================================
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 60) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ============================================================
+        // MOBILE NAV
+        // ============================================================
+        const navToggle = document.getElementById('navToggle');
+        const navOverlay = document.getElementById('navOverlay');
+        const navClose = document.getElementById('navClose');
+
+        function openNav() {
+            navOverlay.classList.add('open');
+            navToggle.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeNav() {
+            navOverlay.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+        navToggle.addEventListener('click', openNav);
+        navClose.addEventListener('click', closeNav);
+        navOverlay.addEventListener('click', (e) => {
+            if (e.target === navOverlay) closeNav();
+        });
+        document.querySelectorAll('.nav-link-mobile').forEach(link => {
+            link.addEventListener('click', closeNav);
+        });
+
+        console.log('✦ Al-Shaan Travels — Fleet Gallery Loaded');
+        console.log('✦ Total images: ' + galleryData.length);
+    </script>
+
+    <!-- ast-loader-script -->
+    <script>
+        window.addEventListener('load', function() {
+            var loader = document.getElementById('ast-loader');
+            if (loader) {
+                loader.style.opacity = '0';
+                setTimeout(function(){ loader.remove(); }, 600);
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al-Shaan Travels — Contact Us</title>
+
+
+    <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
+    <meta name="description"
+        content="Get in touch with Al-Shaan Travels. Premium rental cars, airport transfers, outstation travel and staff transportation from Chennai." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <style>
+        /* ============================================================
+           GLOBAL RESET & BASE
+           ============================================================ */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f6f3ef;
+            color: #1e1b16;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            background: none;
+            color: inherit;
+        }
+
+        ::selection {
+            background: #b85c3a;
+            color: #f6f3ef;
+        }
+
+        /* ============================================================
+           SCROLLBAR
+           ============================================================ */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #e8e2da;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #b85c3a;
+            border-radius: 3px;
+        }
+
+        /* ============================================================
+           UTILITY
+           ============================================================ */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 80px 0;
+            }
+        }
+
+        .accent-color {
+            color: #b85c3a;
+        }
+
+        .section-label {
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #b85c3a;
+            font-weight: 600;
+            margin-bottom: 8px;
+            opacity: 0.7;
+        }
+
+        .section-title {
+            font-family: 'Instrument Serif', serif;
+            font-size: clamp(2.4rem, 6vw, 4rem);
+            font-weight: 400;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+        }
+
+        .section-sub {
+            font-size: clamp(1rem, 1.3vw, 1.15rem);
+            color: rgba(30, 27, 22, 0.65);
+            max-width: 560px;
+            margin-top: 12px;
+            font-weight: 400;
+            line-height: 1.7;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ============================================================
+           BUTTONS
+           ============================================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            letter-spacing: 0.01em;
+            border: 1.5px solid transparent;
+            background: transparent;
+            color: #1e1b16;
+        }
+
+        .btn-primary {
+            background: #b85c3a;
+            color: #f6f3ef;
+            border-color: #b85c3a;
+        }
+
+        .btn-primary:hover {
+            background: #9e4d2e;
+            border-color: #9e4d2e;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(184, 92, 58, 0.25);
+        }
+
+        .btn-outline {
+            border-color: rgba(30, 27, 22, 0.15);
+            color: #1e1b16;
+        }
+
+        .btn-outline:hover {
+            border-color: #b85c3a;
+            background: rgba(184, 92, 58, 0.04);
+            transform: translateY(-2px);
+        }
+
+        .btn-email {
+            background: #1e1b16;
+            color: #f6f3ef;
+            border-color: #1e1b16;
+        }
+
+        .btn-email:hover {
+            background: #3a342c;
+            border-color: #3a342c;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(30, 27, 22, 0.15);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: #fff;
+            border-color: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1da851;
+            border-color: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-sm {
+            padding: 8px 18px;
+            font-size: 0.8rem;
+        }
+
+        /* ============================================================
+           NAVIGATION
+           ============================================================ */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: all 0.4s ease;
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(246, 243, 239, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(30, 27, 22, 0.04);
+            padding: 10px 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-logo-img {
+            height: 50px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+            transition: height 0.4s ease;
+        }
+
+        .navbar.scrolled .nav-logo-img {
+            height: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-logo-img {
+                height: 42px;
+            }
+
+            .navbar.scrolled .nav-logo-img {
+                height: 36px;
+            }
+        }
+
+        .nav-logo span {
+            color: #b85c3a;
+        }
+
+        .nav-logo small {
+            font-size: 0.55rem;
+            font-weight: 400;
+            color: rgba(30, 27, 22, 0.4);
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-left: 4px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: rgba(30, 27, 22, 0.6);
+            transition: color 0.3s;
+            letter-spacing: 0.02em;
+            position: relative;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #b85c3a;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: #b85c3a;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+
+            .nav-cta {
+                display: inline-flex;
+            }
+        }
+
+        .nav-mobile-toggle {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            padding: 4px;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 1.5px;
+            background: #1e1b16;
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        @media (min-width: 768px) {
+            .nav-mobile-toggle {
+                display: none;
+            }
+        }
+
+        .nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(246, 243, 239, 0.98);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .nav-overlay.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .nav-overlay a {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.8rem;
+            color: rgba(30, 27, 22, 0.7);
+            transition: color 0.3s;
+        }
+
+        .nav-overlay a:hover {
+            color: #b85c3a;
+        }
+
+        .nav-overlay .close-btn {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            font-size: 1.6rem;
+            color: #1e1b16;
+            background: none;
+            border: none;
+            cursor: pointer;
+            opacity: 0.5;
+        }
+
+        /* ============================================================
+           PAGE HERO
+           ============================================================ */
+        .page-hero {
+            padding: 140px 0 40px;
+            background: #e8e2da;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -10%;
+            transform: translateY(-50%);
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(184, 92, 58, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .page-hero .section-title {
+            font-size: clamp(2.8rem, 7vw, 4.5rem);
+        }
+
+        /* ============================================================
+           CONTACT SECTION
+           ============================================================ */
+        .contact-section {
+            background: #f6f3ef;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr 1fr;
+                gap: 48px;
+            }
+        }
+
+        /* ===== CONTACT FORM ===== */
+        .contact-form-wrapper {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 28px;
+            border: 1px solid rgba(30, 27, 22, 0.04);
+            box-shadow: 0 2px 12px rgba(30, 27, 22, 0.02);
+        }
+
+        .contact-form-wrapper h3 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.4rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+            margin-bottom: 2px;
+        }
+
+        .contact-form-wrapper .form-sub {
+            font-size: 0.8rem;
+            color: rgba(30, 27, 22, 0.45);
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: rgba(30, 27, 22, 0.55);
+            margin-bottom: 3px;
+            letter-spacing: 0.02em;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 9px 14px;
+            border-radius: 10px;
+            border: 1px solid rgba(30, 27, 22, 0.06);
+            background: #faf8f6;
+            color: #1e1b16;
+            font-size: 0.85rem;
+            font-family: inherit;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: #b85c3a;
+            box-shadow: 0 0 0 3px rgba(184, 92, 58, 0.06);
+            background: #ffffff;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        @media (max-width: 480px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-form-wrapper {
+                padding: 20px 16px;
+            }
+        }
+
+        .form-submit {
+            width: 100%;
+            justify-content: center;
+            padding: 12px;
+            font-size: 0.95rem;
+            margin-top: 6px;
+        }
+
+        /* ===== BUSINESS INFO ===== */
+        .business-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 28px;
+            border: 1px solid rgba(30, 27, 22, 0.04);
+            box-shadow: 0 2px 12px rgba(30, 27, 22, 0.02);
+        }
+
+        .business-card h3 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 1.4rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            color: #1e1b16;
+            margin-bottom: 2px;
+        }
+
+        .business-card .tagline {
+            font-size: 0.8rem;
+            color: rgba(30, 27, 22, 0.45);
+            margin-bottom: 18px;
+        }
+
+        .business-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(30, 27, 22, 0.03);
+        }
+
+        .business-item:last-child {
+            border-bottom: none;
+        }
+
+        .business-item .icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(184, 92, 58, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(184, 92, 58, 0.04);
+            font-size: 0.9rem;
+            color: #b85c3a;
+        }
+
+        .business-item .info .label {
+            font-size: 0.6rem;
+            font-weight: 600;
+            color: rgba(30, 27, 22, 0.35);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .business-item .info .value {
+            font-size: 0.9rem;
+            color: #1e1b16;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+
+        .business-item .info .value a {
+            color: #b85c3a;
+            transition: color 0.3s;
+        }
+
+        .business-item .info .value a:hover {
+            color: #9e4d2e;
+            text-decoration: underline;
+        }
+
+        .quick-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .quick-actions .btn {
+            width: 100%;
+            justify-content: center;
+            padding: 10px;
+            font-size: 0.85rem;
+        }
+
+        /* ============================================================
+           FOOTER (Minimal)
+           ============================================================ */
+        .footer {
+            background: #e8e2da;
+            padding: 24px 0;
+            border-top: 1px solid rgba(30, 27, 22, 0.04);
+            text-align: center;
+        }
+
+        .footer .brand {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #1e1b16;
+        }
+
+        .footer .brand span {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 16px;
+            margin-top: 4px;
+            font-size: 0.65rem;
+        }
+
+        .footer .contact-links a {
+            color: rgba(30, 27, 22, 0.4);
+            transition: color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .footer .contact-links a:hover {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links a i {
+            font-size: 0.65rem;
+        }
+
+        /* ============================================================
+           RESPONSIVE
+           ============================================================ */
+        @media (max-width: 480px) {
+            .page-hero {
+                padding: 120px 0 30px;
+            }
+
+            .contact-form-wrapper {
+                padding: 18px 14px;
+            }
+
+            .business-card {
+                padding: 20px 14px;
+            }
+
+            .section-padding {
+                padding: 40px 0;
+            }
+
+            .footer .contact-links {
+                flex-direction: column;
+                gap: 3px;
+            }
+        }
+
+        /* ============================================================
+           FORM VALIDATION STYLES
+           ============================================================ */
+        .form-group.has-error input,
+        .form-group.has-error textarea,
+        .form-group.has-error select {
+            border-color: #b85c3a;
+            background: rgba(184, 92, 58, 0.02);
+        }
+
+        .error-message {
+            color: #b85c3a;
+            font-size: 0.7rem;
+            margin-top: 4px;
+            display: none;
+            font-weight: 500;
+        }
+
+        .form-group.has-error .error-message {
+            display: block;
+        }
+
+        .form-submit:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none !important;
+            background: #a8a298;
+            border-color: #a8a298;
+        }
+
+        /* ============================================================
+           REDUCED MOTION
+           ============================================================ */
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* ============================================================
+           FOOTER
+           ============================================================ */
+        .footer {
+            background: #e8e2da;
+            padding: 20px 0;
+            border-top: 1px solid rgba(30, 27, 22, 0.04);
+            text-align: center;
+            color: #b85c3a;
+        }
+
+        .footer .brand {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #1e1b16;
+        }
+
+        .footer .brand span {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 16px;
+            margin-top: 4px;
+            font-size: 0.65rem;
+        }
+
+        .footer .contact-links a {
+            color: rgba(30, 27, 22, 0.4);
+            transition: color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .footer .contact-links a:hover {
+            color: #b85c3a;
+        }
+
+        .footer .contact-links a i {
+            font-size: 0.65rem;
+        }
+            @keyframes pulseLoader { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    </style>
+</head>
+
+<body>
+
+    <!-- AST Loader -->
+    <div id="ast-loader" style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
+        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;" fetchpriority="high">
+    </div>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="index.html" class="nav-logo" aria-label="Al-Shaan Travels Home">
+                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img" fetchpriority="high" />
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <a href="#contact-form" class="btn btn-primary btn-sm nav-cta">Get in Touch</a>
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Overlay -->
+    <div class="nav-overlay" id="navOverlay" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <button class="close-btn" id="navClose" aria-label="Close navigation">✕</button>
+        <a href="index.html" class="nav-link-mobile">Home</a>
+        <a href="packages.html" class="nav-link-mobile">Packages</a>
+        <a href="gallery.html" class="nav-link-mobile">Gallery</a>
+        <a href="about.html" class="nav-link-mobile">About</a>
+        <a href="contact.html" class="nav-link-mobile">Contact</a>
+        <a href="#contact-form" class="btn btn-primary">Get in Touch</a>
+    </div>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero" id="page-hero">
+        <div class="container">
+            <div class="section-label">✦ Get in Touch</div>
+            <h1 class="section-title">Plan Your <span class="accent-color">Journey</span></h1>
+            <p class="section-sub">
+                Reach out to us and we'll help you find the perfect ride for your business.
+                We're available 24/7 to assist with all your corporate travel needs.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section section-padding" id="contact-form">
+        <div class="container">
+            <div class="contact-wrapper">
+
+                <!-- ===== CONTACT FORM ===== -->
+                <div class="contact-form-wrapper">
+                    <h3>Send a Message</h3>
+                    <p class="form-sub">Fill in the details and we'll get back to you within 24 hours.</p>
+
+                    <form id="contactForm" novalidate>
+                        <!-- Name -->
+                        <div class="form-group" id="groupName">
+                            <label for="contactName">Name <span style="color:#b85c3a;">*</span></label>
+                            <input type="text" id="contactName" placeholder="Your full name" required />
+                            <div class="error-message">Please enter your name.</div>
+                        </div>
+
+                        <!-- Contact Person -->
+                        <div class="form-group">
+                            <label for="contactPerson">Contact Person</label>
+                            <input type="text" id="contactPerson" placeholder="Who should we contact?" />
+                        </div>
+
+                        <!-- Phone + Email (row) -->
+                        <div class="form-row">
+                            <div class="form-group" id="groupPhone">
+                                <label for="contactPhone">Phone <span style="color:#b85c3a;">*</span></label>
+                                <input type="tel" id="contactPhone" placeholder="e.g. 9176263786" required />
+                                <div class="error-message">Please enter a valid 10-digit mobile number.</div>
+                            </div>
+                            <div class="form-group" id="groupEmail">
+                                <label for="contactEmail">Email <span style="color:#b85c3a;">*</span></label>
+                                <input type="email" id="contactEmail" placeholder="your@email.com" required />
+                                <div class="error-message">Please enter a valid email address.</div>
+                            </div>
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="form-group" id="groupSubject">
+                            <label for="contactSubject">Subject <span style="color:#b85c3a;">*</span></label>
+                            <select id="contactSubject" required>
+                                <option value="">Select a subject...</option>
+                                <option value="General Enquiry">General Enquiry</option>
+                                <option value="Corporate Package">Corporate Package</option>
+                                <option value="Airport Transfer">Airport Transfer</option>
+                                <option value="Outstation Travel">Outstation Travel</option>
+                                <option value="Staff Transportation">Staff Transportation</option>
+                                <option value="Fleet Leasing">Fleet Leasing</option>
+                                <option value="Event Transport">Event Transport</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <div class="error-message">Please select a subject of interest.</div>
+                        </div>
+
+                        <!-- Requirements -->
+                        <div class="form-group">
+                            <label for="contactRequirements">Requirements</label>
+                            <input type="text" id="contactRequirements"
+                                placeholder="e.g. 25 days, 12-seater, corporate contract" />
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group" id="groupMessage">
+                            <label for="contactMessage">Message <span style="color:#b85c3a;">*</span></label>
+                            <textarea id="contactMessage" placeholder="Tell us about your requirements..."
+                                required></textarea>
+                            <div class="error-message">Please write a message detailing your request.</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit" id="submitBtn" disabled>
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- ===== BUSINESS INFO ===== -->
+                <div class="business-card">
+                    <h3>AL-SHAAN TRAVELS</h3>
+                    <p class="tagline">Rental Cab &amp; Staff Transport Service</p>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fas fa-map-pin"></i></div>
+                        <div class="info">
+                            <div class="label">Address</div>
+                            <div class="value">
+                                No. 39, 14th Street, Sakthivel Nagar<br />
+                                Puzhal, Chennai - 600 066
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fas fa-phone"></i></div>
+                        <div class="info">
+                            <div class="label">Phone</div>
+                            <div class="value">
+                                <a href="tel:+919176263786">9176263786</a>
+                                <span style="color:rgba(30,27,22,0.2); margin:0 4px;">|</span>
+                                <a href="tel:+919150708877">9150708877</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info">
+                            <div class="label">Email</div>
+                            <div class="value">
+                                <a href="#" onclick="openGmail(event)">astshafi@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="info">
+                            <div class="label">WhatsApp</div>
+                            <div class="value">
+                                <a href="https://wa.me/919176263786" target="_blank" rel="noopener">9176263786</a>
+                                <span style="color:rgba(30,27,22,0.2); margin:0 4px;">|</span>
+                                <a href="https://wa.me/919150708877" target="_blank" rel="noopener">9150708877</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fas fa-file-contract"></i></div>
+                        <div class="info">
+                            <div class="label">GSTIN</div>
+                            <div class="value">33BCLPS3983E2Z9</div>
+                        </div>
+                    </div>
+
+                    <div class="business-item">
+                        <div class="icon"><i class="fas fa-trophy"></i></div>
+                        <div class="info">
+                            <div class="label">MSME</div>
+                            <div class="value">UDYAM-TN-24-0006993</div>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+                        <a href="#" class="btn btn-email" onclick="openGmail(event)">
+                            <i class="fas fa-envelope"></i> Email Us
+                        </a>
+                        <a href="https://wa.me/919176263786" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Us
+                        </a>
+                        <a href="tel:+919176263786" class="btn btn-outline">
+                            <i class="fas fa-phone"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+    FOOTER
+    ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="brand">AL-SHAAN <span>TRAVELS</span></div>
+            <div class="contact-links">
+                <a href="tel:+919176263786"><i class="fas fa-phone"></i> 9176263786</a>
+                <a href="tel:+919150708877"><i class="fas fa-phone"></i> 9150708877</a>
+                <a href="#" onclick="window.openAlShaanMail({ event: event })"><i class="fas fa-envelope"></i>
+                    astshafi@gmail.com</a>
+                <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
+                    WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+    SCRIPTS
+    ============================================================ -->
+    <script src="mailrouting.js"></script>
+    <script>
+        // ===== GMAIL REDIRECT =====
+        function openGmail(event) {
+            if (event && event.preventDefault) event.preventDefault();
+            window.openAlShaanMail({
+                subject: 'Enquiry — Al-Shaan Travels',
+                body: 'Hello Al-Shaan Travels,\n\nI would like to enquire about your services.\n\nPlease contact me with availability and pricing.\n\nThank you.',
+                event: event
+            });
+        }
+        window.openGmail = openGmail;
+
+        // ===== NAV SCROLL =====
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 60) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== MOBILE NAV =====
+        const navToggle = document.getElementById('navToggle');
+        const navOverlay = document.getElementById('navOverlay');
+        const navClose = document.getElementById('navClose');
+
+        function openNav() {
+            navOverlay.classList.add('open');
+            navToggle.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeNav() {
+            navOverlay.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+        navToggle.addEventListener('click', openNav);
+        navClose.addEventListener('click', closeNav);
+        navOverlay.addEventListener('click', (e) => {
+            if (e.target === navOverlay) closeNav();
+        });
+        document.querySelectorAll('.nav-link-mobile').forEach(link => {
+            link.addEventListener('click', closeNav);
+        });
+
+        // ============================================================
+        // CONTACT FORM VALIDATION & SUBMISSION
+        // ============================================================
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.getElementById('contactForm');
+            if (!form) return;
+
+            const nameInp = document.getElementById('contactName');
+            const phoneInp = document.getElementById('contactPhone');
+            const emailInp = document.getElementById('contactEmail');
+            const subjectInp = document.getElementById('contactSubject');
+            const msgInp = document.getElementById('contactMessage');
+            const submitBtn = document.getElementById('submitBtn');
+
+            const groupName = document.getElementById('groupName');
+            const groupPhone = document.getElementById('groupPhone');
+            const groupEmail = document.getElementById('groupEmail');
+            const groupSubject = document.getElementById('groupSubject');
+            const groupMessage = document.getElementById('groupMessage');
+
+            function valPhone(v) {
+                const cleaned = v.replace(/[\s\-\(\)]/g, '');
+                return /^\d{10}$/.test(cleaned);
+            }
+
+            function valEmail(v) {
+                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+            }
+
+            function valNotEmpty(v) {
+                return v.trim().length > 0;
+            }
+
+            // Checker to toggle button disable state
+            function checkFormValidity() {
+                const isNameValid = valNotEmpty(nameInp.value);
+                const isPhoneValid = valPhone(phoneInp.value);
+                const isEmailValid = valEmail(emailInp.value);
+                const isSubjectValid = valNotEmpty(subjectInp.value);
+                const isMsgValid = valNotEmpty(msgInp.value);
+
+                const isFormValid = isNameValid && isPhoneValid && isEmailValid && isSubjectValid && isMsgValid;
+                submitBtn.disabled = !isFormValid;
+                return isFormValid;
+            }
+
+            let touchedFields = new Set();
+
+            function handleFieldValidation(input, group, validatorFn, fieldName) {
+                if (!touchedFields.has(fieldName)) return;
+                const isValid = validatorFn(input.value);
+                if (isValid) {
+                    group.classList.remove('has-error');
+                } else {
+                    group.classList.add('has-error');
+                }
+            }
+
+            function registerField(input, group, validatorFn, fieldName) {
+                input.addEventListener('blur', () => {
+                    touchedFields.add(fieldName);
+                    handleFieldValidation(input, group, validatorFn, fieldName);
+                    checkFormValidity();
+                });
+
+                input.addEventListener('input', () => {
+                    handleFieldValidation(input, group, validatorFn, fieldName);
+                    checkFormValidity();
+                });
+            }
+
+            registerField(nameInp, groupName, valNotEmpty, 'name');
+            registerField(phoneInp, groupPhone, valPhone, 'phone');
+            registerField(emailInp, groupEmail, valEmail, 'email');
+            registerField(subjectInp, groupSubject, valNotEmpty, 'subject');
+            registerField(msgInp, groupMessage, valNotEmpty, 'message');
+
+            subjectInp.addEventListener('change', () => {
+                touchedFields.add('subject');
+                handleFieldValidation(subjectInp, groupSubject, valNotEmpty, 'subject');
+                checkFormValidity();
+            });
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                touchedFields.add('name');
+                touchedFields.add('phone');
+                touchedFields.add('email');
+                touchedFields.add('subject');
+                touchedFields.add('message');
+
+                const nameOk = valNotEmpty(nameInp.value);
+                const phoneOk = valPhone(phoneInp.value);
+                const emailOk = valEmail(emailInp.value);
+                const subjectOk = valNotEmpty(subjectInp.value);
+                const msgOk = valNotEmpty(msgInp.value);
+
+                handleFieldValidation(nameInp, groupName, valNotEmpty, 'name');
+                handleFieldValidation(phoneInp, groupPhone, valPhone, 'phone');
+                handleFieldValidation(emailInp, groupEmail, valEmail, 'email');
+                handleFieldValidation(subjectInp, groupSubject, valNotEmpty, 'subject');
+                handleFieldValidation(msgInp, groupMessage, valNotEmpty, 'message');
+
+                const isFormValid = nameOk && phoneOk && emailOk && subjectOk && msgOk;
+
+                if (!isFormValid) {
+                    checkFormValidity();
+                    return;
+                }
+
+                const name = nameInp.value;
+                const person = document.getElementById('contactPerson').value || 'Not specified';
+                const phone = phoneInp.value;
+                const email = emailInp.value;
+                const subject = subjectInp.value;
+                const requirements = document.getElementById('contactRequirements').value || 'Not specified';
+                const message = msgInp.value;
+
+                const body = [
+                    'Hello Al-Shaan Travels,',
+                    'I would like to request a quote for your transportation services.',
+                    '',
+                    `Name: ${name}`,
+                    `Contact Person: ${person}`,
+                    `Phone: ${phone}`,
+                    `Email: ${email}`,
+                    `Subject: ${subject}`,
+                    `Requirements: ${requirements}`,
+                    '',
+                    'Message:',
+                    message,
+                    '',
+                    'Thank you.'
+                ].join('\n');
+
+                window.openAlShaanMail({
+                    subject: 'Quote Enquiry – Al-Shaan Travels',
+                    body: body,
+                    event: e
+                });
+            });
+
+            // Run initial check
+            checkFormValidity();
+        });
+
+        console.log('✦ Al-Shaan Travels — Premium Contact Page');
+        console.log('✦ Email: astshafi@gmail.com');
+        console.log('✦ Phone: 9176263786 (Primary), 9150708877 (Secondary)');
+    </script>
+
+    <!-- ast-loader-script -->
+    <script>
+        window.addEventListener('load', function() {
+            var loader = document.getElementById('ast-loader');
+            if (loader) {
+                loader.style.opacity = '0';
+                setTimeout(function(){ loader.remove(); }, 600);
+            }
+        });
+    </script>
+</body>
+
+</html>
