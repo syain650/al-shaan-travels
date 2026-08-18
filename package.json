@@ -1,0 +1,16 @@
+{
+  "name": "al-shaan-travels",
+  "version": "1.0.0",
+  "description": "Al-Shaan Travels - Premium Corporate Mobility Since 1999",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build needed'",
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["travel", "transportation", "car-rental"],
+  "author": "Al-Shaan Travels",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
