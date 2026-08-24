@@ -4,12 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Al-Shaan Travels — Services</title>
+    <title>Corporate Travel Services & Monthly Packages — AST Rental</title>
+    <meta name="description"
+        content="Explore monthly vehicle contract packages, customized corporate car rentals, and group employee transport services in Chennai. Request a Quote today." />
+    <link rel="canonical" href="https://astrental.com/packages.html" />
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://astrental.com/packages.html" />
+    <meta property="og:title" content="Corporate Travel Services & Monthly Packages — AST Rental" />
+    <meta property="og:description"
+        content="Explore monthly vehicle contract packages, customized corporate car rentals, and group employee transport services in Chennai. Request a Quote today." />
+    <meta property="og:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
+    <meta property="og:site_name" content="AST Rental" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://astrental.com/packages.html" />
+    <meta property="twitter:title" content="Corporate Travel Services & Monthly Packages — AST Rental" />
+    <meta property="twitter:description"
+        content="Explore monthly vehicle contract packages, customized corporate car rentals, and group employee transport services in Chennai. Request a Quote today." />
+    <meta property="twitter:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
 
     <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
-    <meta name="description"
-        content="Corporate vehicle packages and professional transportation services for businesses." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -996,6 +1013,51 @@
             padding: 12px;
         }
 
+        /* Form validation & Button loading styles */
+        .form-group.has-error input,
+        .form-group.has-error select {
+            border-color: #b85c3a !important;
+            background-color: rgba(184, 92, 58, 0.05) !important;
+        }
+
+        .form-group.has-error .error-message {
+            display: block !important;
+        }
+
+        @keyframes btnSpinner {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .btn.loading {
+            position: relative;
+            color: transparent !important;
+            pointer-events: none;
+        }
+
+        .btn.loading::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            top: 50%;
+            left: 50%;
+            margin-top: -8px;
+            margin-left: -8px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: btnSpinner 0.6s linear infinite;
+        }
+
+        .btn-outline.loading::after {
+            border-top-color: #b85c3a;
+            border-color: rgba(184, 92, 58, 0.2);
+        }
+
+
+
         /* ============================================================
            RESPONSIVE
            ============================================================ */
@@ -1178,21 +1240,93 @@
         .footer .contact-links a i {
             font-size: 0.65rem;
         }
-            @keyframes pulseLoader { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        @keyframes pulseLoader {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
     </style>
+
+    <!-- JSON-LD Service & BreadcrumbList Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://astrental.com/packages.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://astrental.com"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services & Packages",
+              "item": "https://astrental.com/packages.html"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://astrental.com/packages.html#service",
+          "name": "Corporate Car Rental & Staff Transportation Services",
+          "serviceType": "Commercial Car Rental & Corporate Mobility",
+          "provider": {
+            "@type": "LocalBusiness",
+            "name": "AST Rental",
+            "image": "https://astrental.com/img-src/ast-logo-primary.png",
+            "telephone": "+919176963786",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "No. 39, 14th Street, Sakthivel Nagar, Puzhal",
+              "addressLocality": "Chennai",
+              "addressRegion": "Tamil Nadu",
+              "postalCode": "600066",
+              "addressCountry": "IN"
+            }
+          },
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Chennai"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Tamil Nadu"
+            }
+          ],
+          "description": "AST Rental provides customized B2B corporate mobility packages, employee daily staff transportation services, airport shuttle pickups, outstation tourist vehicle rental, and force traveller hires."
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
 
     <!-- AST Loader -->
-    <div id="ast-loader" style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
-        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;" fetchpriority="high">
+    <div id="ast-loader"
+        style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
+        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;"
+            fetchpriority="high">
     </div>
     <!-- ===== NAVIGATION ===== -->
     <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
         <div class="container">
             <a href="index.html" class="nav-logo" aria-label="Al-Shaan Travels Home">
-                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img" fetchpriority="high" />
+                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img"
+                    fetchpriority="high" />
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -1238,7 +1372,8 @@
 
                 <!-- Tempo Traveller -->
                 <div class="vehicle-card" data-vehicle="Tempo Traveller">
-                    <img src="img-src/Tempo-12-Seater.png" alt="Tempo Traveller" loading="lazy" />
+                    <img src="img-src/Tempo-12-Seater.png" alt="Tempo Traveller" loading="lazy" decoding="async"
+                        width="1000" height="667" />
                     <h3>TEMPO TRAVELLER</h3>
                     <div class="capacity">AC 12+1 • Seat Belt Equipped</div>
                     <div class="specs">
@@ -1257,7 +1392,8 @@
 
                 <!-- Urbania -->
                 <div class="vehicle-card" data-vehicle="Urbania">
-                    <img src="img-src/force-urbania.png" alt="Urbania" loading="lazy" />
+                    <img src="img-src/force-urbania.png" alt="Urbania" loading="lazy" decoding="async" width="1000"
+                        height="667" />
                     <h3>URBANIA</h3>
                     <div class="capacity">12 Seats • Seat Belt Equipped</div>
                     <div class="specs">
@@ -1276,7 +1412,8 @@
 
                 <!-- Innova Crysta -->
                 <div class="vehicle-card" data-vehicle="Innova Crysta">
-                    <img src="img-src/Toyota-Inv-Crysta.png" alt="Innova Crysta" loading="lazy" />
+                    <img src="img-src/Toyota-Inv-Crysta.png" alt="Innova Crysta" loading="lazy" decoding="async"
+                        width="1000" height="667" />
                     <h3>INNOVA CRYSTA</h3>
                     <div class="capacity">Premium Executive</div>
                     <div class="specs">
@@ -1295,7 +1432,8 @@
 
                 <!-- Swift Dzire -->
                 <div class="vehicle-card" data-vehicle="Swift Dzire">
-                    <img src="img-src/swift-dezire.png" alt="Swift Dzire" loading="lazy" />
+                    <img src="img-src/swift-dezire.png" alt="Swift Dzire" loading="lazy" decoding="async" width="1000"
+                        height="667" />
                     <h3>SWIFT DZIRE</h3>
                     <div class="capacity">Economy Sedan</div>
                     <div class="specs">
@@ -1519,6 +1657,12 @@
                 <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
                     WhatsApp</a>
             </div>
+            <div class="footer-legal"
+                style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px; font-size: 0.75rem; color: rgba(246, 243, 239, 0.5);">
+                <a href="privacy-policy.html" style="color: inherit; text-decoration: none; margin-right: 15px;">Privacy
+                    Policy</a>
+                <a href="terms.html" style="color: inherit; text-decoration: none;">Terms &amp; Conditions</a>
+            </div>
         </div>
     </footer>
 
@@ -1530,23 +1674,43 @@
             <p class="sub" id="modalSub">Tell us about your requirement and we'll get back to you.</p>
             <form id="enquiryForm" novalidate>
                 <input type="hidden" id="enqItem" value="Tempo Traveller" />
-                <div class="form-group">
-                    <label for="enqPassengers">Number of Passengers</label>
-                    <select id="enqPassengers">
-                        <option value="1–4">1–4</option>
-                        <option value="5–7">5–7</option>
-                        <option value="8–12">8–12</option>
-                        <option value="12+">12+</option>
-                    </select>
+
+                <div class="form-row">
+                    <div class="form-group" id="enqNameGroup">
+                        <label for="enqName">Name <span style="color:#b85c3a;">*</span></label>
+                        <input type="text" id="enqName" placeholder="Your Name" required />
+                        <div class="error-message"
+                            style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">Please enter your
+                            name.</div>
+                    </div>
+                    <div class="form-group" id="enqPhoneGroup">
+                        <label for="enqPhone">Phone Number <span style="color:#b85c3a;">*</span></label>
+                        <input type="tel" id="enqPhone" placeholder="10-digit Mobile" required />
+                        <div class="error-message"
+                            style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">Please enter a valid
+                            10-digit mobile number.</div>
+                    </div>
                 </div>
-                <div class="form-group">
-                    <label for="enqTripType" id="tripTypeLabel">Package Type</label>
-                    <select id="enqTripType">
-                        <option value="Monthly Corporate">Monthly Corporate</option>
-                        <option value="Weekly Rental">Weekly Rental</option>
-                        <option value="Daily Rental">Daily Rental</option>
-                        <option value="Custom Quote">Custom Quote</option>
-                    </select>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="enqPassengers">Number of Passengers</label>
+                        <select id="enqPassengers">
+                            <option value="1–4">1–4</option>
+                            <option value="5–7">5–7</option>
+                            <option value="8–12">8–12</option>
+                            <option value="12+">12+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="enqTripType" id="tripTypeLabel">Package Type</label>
+                        <select id="enqTripType">
+                            <option value="Monthly Corporate">Monthly Corporate</option>
+                            <option value="Weekly Rental">Weekly Rental</option>
+                            <option value="Daily Rental">Daily Rental</option>
+                            <option value="Custom Quote">Custom Quote</option>
+                        </select>
+                    </div>
                 </div>
                 <div class="form-row">
                     <div class="form-group">
@@ -1568,6 +1732,21 @@
                         <input type="text" id="enqTime" placeholder="e.g. 25 days" />
                     </div>
                 </div>
+
+                <div class="form-group" id="enqConsentGroup" style="margin-top: 10px; margin-bottom: 20px;">
+                    <label
+                        style="display: flex; align-items: flex-start; gap: 8px; font-weight: normal; font-size: 0.75rem; cursor: pointer; color: rgba(30, 27, 22, 0.7);">
+                        <input type="checkbox" id="enqConsent" required style="margin-top: 2px;" />
+                        <span>I agree to the <a href="terms.html" target="_blank"
+                                style="color: #b85c3a; text-decoration: underline;">Terms &amp; Conditions</a> and <a
+                                href="privacy-policy.html" target="_blank"
+                                style="color: #b85c3a; text-decoration: underline;">Privacy Policy</a>, and consent to
+                            being contacted.</span>
+                    </label>
+                    <div class="error-message" style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">
+                        You must accept the terms.</div>
+                </div>
+
                 <div class="modal-actions">
                     <button type="button" class="btn btn-email" id="modalEmailBtn">
                         <i class="fas fa-envelope"></i> Send Email Enquiry
@@ -1719,7 +1898,64 @@
             if (e.target === modal) closeModal();
         });
 
+        function valName(val) {
+            return val.trim().length > 0;
+        }
+
+        function valPhone(val) {
+            const cleaned = val.replace(/[\s\-\(\)]/g, '');
+            return /^\d{10}$/.test(cleaned);
+        }
+
+        function handleValidation(elementInp, groupEl, validatorFn) {
+            const isValid = validatorFn(elementInp.value);
+            if (isValid) {
+                groupEl.classList.remove('has-error');
+            } else {
+                groupEl.classList.add('has-error');
+            }
+            return isValid;
+        }
+
+        function validateEnquiryForm() {
+            const nameEl = document.getElementById('enqName');
+            const nameGrp = document.getElementById('enqNameGroup');
+            const phoneEl = document.getElementById('enqPhone');
+            const phoneGrp = document.getElementById('enqPhoneGroup');
+            const consentEl = document.getElementById('enqConsent');
+            const consentGrp = document.getElementById('enqConsentGroup');
+
+            const isNameOk = handleValidation(nameEl, nameGrp, valName);
+            const isPhoneOk = handleValidation(phoneEl, phoneGrp, valPhone);
+
+            const isConsentOk = consentEl.checked;
+            if (isConsentOk) {
+                consentGrp.classList.remove('has-error');
+            } else {
+                consentGrp.classList.add('has-error');
+            }
+
+            return isNameOk && isPhoneOk && isConsentOk;
+        }
+
+        // Live validation listeners
+        document.getElementById('enqName').addEventListener('input', function () {
+            handleValidation(this, document.getElementById('enqNameGroup'), valName);
+        });
+        document.getElementById('enqPhone').addEventListener('input', function () {
+            handleValidation(this, document.getElementById('enqPhoneGroup'), valPhone);
+        });
+        document.getElementById('enqConsent').addEventListener('change', function () {
+            if (this.checked) {
+                document.getElementById('enqConsentGroup').classList.remove('has-error');
+            } else {
+                document.getElementById('enqConsentGroup').classList.add('has-error');
+            }
+        });
+
         function buildEnquiryText() {
+            const name = document.getElementById('enqName').value || 'Not specified';
+            const phone = document.getElementById('enqPhone').value || 'Not specified';
             const item = enqItem.value || 'Tempo Traveller';
             const passengers = enqPassengers.value || '1–4';
             const tripType = enqTripType.value || 'Not specified';
@@ -1729,6 +1965,8 @@
             const duration = enqTime.value || 'Not specified';
             const typeLabel = isPackage ? 'Package Type' : 'Trip Type';
             return [
+                `Name: ${name}`,
+                `Phone: ${phone}`,
                 `Item: ${item}`,
                 `Passengers: ${passengers}`,
                 `${typeLabel}: ${tripType}`,
@@ -1740,31 +1978,61 @@
         }
 
         function buildEmailBody() {
-            return `Hello Al-Shaan Travels,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
+            return `Hello AST Rental,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
         }
 
         function buildWhatsAppBody() {
-            return `Hi Al-Shaan Travels,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
+            return `Hi AST Rental,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
+        }
+
+        function processInteractiveSubmit(btn, onTriggerFn) {
+            if (!validateEnquiryForm()) {
+                return;
+            }
+
+            // Show Loading State
+            btn.classList.add('loading');
+            btn.disabled = true;
+
+            // Track conversion event
+            if (window.ASTAnalytics) {
+                window.ASTAnalytics.track('Quote Form Submission', {
+                    item: enqItem.value,
+                    tripType: enqTripType.value,
+                    passengers: enqPassengers.value
+                });
+            }
+
+            setTimeout(() => {
+                onTriggerFn();
+
+                // Redirect parent screen, keeping tab routing clean
+                setTimeout(() => {
+                    window.location.href = 'success.html';
+                }, 800);
+            }, 1000);
         }
 
         // ===== MODAL EMAIL (Gmail) =====
-        modalEmailBtn.addEventListener('click', () => {
-            const subject = `Enquiry — Al-Shaan Travels (${enqItem.value})`;
-            const body = buildEmailBody();
-            window.openAlShaanMail({
-                subject: subject,
-                body: body
+        modalEmailBtn.addEventListener('click', (e) => {
+            processInteractiveSubmit(modalEmailBtn, () => {
+                const subject = `Enquiry — AST Rental (${enqItem.value})`;
+                const body = buildEmailBody();
+                window.openAlShaanMail({
+                    subject: subject,
+                    body: body
+                });
             });
-            closeModal();
         });
 
         // ===== MODAL WHATSAPP =====
-        modalWhatsAppBtn.addEventListener('click', () => {
-            const body = buildWhatsAppBody();
-            const phone = '919176263786';
-            const url = `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
-            window.open(url, '_blank');
-            closeModal();
+        modalWhatsAppBtn.addEventListener('click', (e) => {
+            processInteractiveSubmit(modalWhatsAppBtn, () => {
+                const body = buildWhatsAppBody();
+                const phone = '919176263786';
+                const url = `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
+                window.open(url, '_blank');
+            });
         });
 
         // ===== KEYBOARD ESCAPE =====
@@ -1780,15 +2048,21 @@
         console.log('✦ Phone: 9176263786 (Primary), 9150708877 (Secondary)');
     </script>
 
+
+
+    <script src="analytics.js" defer></script>
+
     <!-- ast-loader-script -->
     <script>
-        window.addEventListener('load', function() {
+        window.addEventListener('load', function () {
             var loader = document.getElementById('ast-loader');
             if (loader) {
                 loader.style.opacity = '0';
-                setTimeout(function(){ loader.remove(); }, 600);
+                setTimeout(function () { loader.remove(); }, 600);
             }
         });
+
+
     </script>
 </body>
 

@@ -4,12 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Al-Shaan Travels — About Us</title>
+    <title>About AST Travels — 27 Years of Corporate Transport Excellence</title>
+    <meta name="description"
+        content="Learn about AST Travels, Chennai's trusted B2B corporate mobility partner since 1999. Specializing in employee transportation and premium executive cabs." />
+    <link rel="canonical" href="https://astrental.com/about.html" />
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://astrental.com/about.html" />
+    <meta property="og:title" content="About AST Travels — 27 Years of Corporate Transport Excellence" />
+    <meta property="og:description"
+        content="Learn about AST Travels, Chennai's trusted B2B corporate mobility partner since 1999. Specializing in employee transportation and premium executive cabs." />
+    <meta property="og:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
+    <meta property="og:site_name" content="AST Rental" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://astrental.com/about.html" />
+    <meta property="twitter:title" content="About AST Travels — 27 Years of Corporate Transport Excellence" />
+    <meta property="twitter:description"
+        content="Learn about AST Travels, Chennai's trusted B2B corporate mobility partner since 1999. Specializing in employee transportation and premium executive cabs." />
+    <meta property="twitter:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
 
     <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
-    <meta name="description"
-        content="27 Years of corporate transportation. Premium rental cars, airport transfers, outstation travel and staff transportation from Chennai." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -1013,21 +1030,35 @@
         .footer .contact-links a i {
             font-size: 0.65rem;
         }
-            @keyframes pulseLoader { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        @keyframes pulseLoader {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
     </style>
 </head>
 
 <body>
 
     <!-- AST Loader -->
-    <div id="ast-loader" style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
-        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;" fetchpriority="high">
+    <div id="ast-loader"
+        style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
+        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;"
+            fetchpriority="high">
     </div>
     <!-- ===== NAVIGATION ===== -->
     <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
         <div class="container">
             <a href="index.html" class="nav-logo" aria-label="Al-Shaan Travels Home">
-                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img" fetchpriority="high" />
+                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img"
+                    fetchpriority="high" />
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -1100,7 +1131,8 @@
                     </p>
                 </div>
                 <div class="story-image">
-                    <img src="img-src/abt-img.png" alt="About Al-Shaan Travels Experience" class="abt-img" loading="lazy" />
+                    <img src="img-src/abt-img.jpg" alt="About Al-Shaan Travels Experience" class="abt-img"
+                        loading="lazy" decoding="async" width="800" height="600" />
                 </div>
             </div>
         </div>
@@ -1283,6 +1315,12 @@
                 <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
                     WhatsApp</a>
             </div>
+            <div class="footer-legal"
+                style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px; font-size: 0.75rem; color: rgba(246, 243, 239, 0.5);">
+                <a href="privacy-policy.html" style="color: inherit; text-decoration: none; margin-right: 15px;">Privacy
+                    Policy</a>
+                <a href="terms.html" style="color: inherit; text-decoration: none;">Terms &amp; Conditions</a>
+            </div>
         </div>
     </footer>
 
@@ -1356,13 +1394,17 @@
         });
     </script>
 
+
+
+    <script src="analytics.js" defer></script>
+
     <!-- ast-loader-script -->
     <script>
-        window.addEventListener('load', function() {
+        window.addEventListener('load', function () {
             var loader = document.getElementById('ast-loader');
             if (loader) {
                 loader.style.opacity = '0';
-                setTimeout(function(){ loader.remove(); }, 600);
+                setTimeout(function () { loader.remove(); }, 600);
             }
         });
     </script>

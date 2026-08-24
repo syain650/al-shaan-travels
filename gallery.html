@@ -4,12 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Al-Shaan Travels — Fleet Gallery</title>
+    <title>Our Premium Corporate Vehicle Fleet — AST Rental Gallery</title>
+    <meta name="description"
+        content="View photos of our executive fleet available for corporate hire: Toyota Innova Crysta, Hycross, Force Urbania, and Tempo Travellers in Chennai." />
+    <link rel="canonical" href="https://astrental.com/gallery.html" />
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://astrental.com/gallery.html" />
+    <meta property="og:title" content="Our Premium Corporate Vehicle Fleet — AST Rental Gallery" />
+    <meta property="og:description"
+        content="View photos of our executive fleet available for corporate hire: Toyota Innova Crysta, Hycross, Force Urbania, and Tempo Travellers in Chennai." />
+    <meta property="og:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
+    <meta property="og:site_name" content="AST Rental" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://astrental.com/gallery.html" />
+    <meta property="twitter:title" content="Our Premium Corporate Vehicle Fleet — AST Rental Gallery" />
+    <meta property="twitter:description"
+        content="View photos of our executive fleet available for corporate hire: Toyota Innova Crysta, Hycross, Force Urbania, and Tempo Travellers in Chennai." />
+    <meta property="twitter:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
 
     <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
-    <meta name="description"
-        content="Explore our premium fleet of vehicles — Innova, Hycross, Swift Dzire, Tempo Traveller, Urbania, and more." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -838,21 +855,35 @@
         .footer .contact-links a i {
             font-size: 0.65rem;
         }
-            @keyframes pulseLoader { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        @keyframes pulseLoader {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+        }
     </style>
 </head>
 
 <body>
 
     <!-- AST Loader -->
-    <div id="ast-loader" style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
-        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;" fetchpriority="high">
+    <div id="ast-loader"
+        style="position:fixed;inset:0;background:#f6f3ef;z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;">
+        <img src="img-src/ast-logo-primary.png" alt="Loading" style="height:50px;animation: pulseLoader 1.5s infinite;"
+            fetchpriority="high">
     </div>
     <!-- ===== NAVIGATION ===== -->
     <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
         <div class="container">
             <a href="index.html" class="nav-logo" aria-label="Al-Shaan Travels Home">
-                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img" fetchpriority="high" />
+                <img src="img-src/ast-logo-primary.png" alt="Al-Shaan Travels Logo" class="nav-logo-img"
+                    fetchpriority="high" />
             </a>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -939,6 +970,12 @@
                 <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
                     WhatsApp</a>
             </div>
+            <div class="footer-legal"
+                style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px; font-size: 0.75rem; color: rgba(246, 243, 239, 0.5);">
+                <a href="privacy-policy.html" style="color: inherit; text-decoration: none; margin-right: 15px;">Privacy
+                    Policy</a>
+                <a href="terms.html" style="color: inherit; text-decoration: none;">Terms &amp; Conditions</a>
+            </div>
         </div>
     </footer>
 
@@ -956,7 +993,7 @@
                 id: i,
                 category: 'all',
                 categoryLabel: 'Gallery Image ' + i,
-                src: `img-src/Gallery-img-src/${i}.png`,
+                src: `img-src/Gallery-img-src/${i}.jpg`,
                 alt: `Al-Shaan Premium Fleet ${i}`
             });
         }
@@ -1115,13 +1152,17 @@
         console.log('✦ Total images: ' + galleryData.length);
     </script>
 
+
+
+    <script src="analytics.js" defer></script>
+
     <!-- ast-loader-script -->
     <script>
-        window.addEventListener('load', function() {
+        window.addEventListener('load', function () {
             var loader = document.getElementById('ast-loader');
             if (loader) {
                 loader.style.opacity = '0';
-                setTimeout(function(){ loader.remove(); }, 600);
+                setTimeout(function () { loader.remove(); }, 600);
             }
         });
     </script>

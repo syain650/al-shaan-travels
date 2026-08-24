@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You — AST Rental</title>
+    <meta name="robots" content="noindex, follow" />
+
+    <!-- CSS Standard Variables (to match global design theme) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <style>
+        :root {
+            --primary: #1e1b16;
+            --accent: #b85c3a;
+            --accent-hover: #9c4c2e;
+            --bg-light: #f6f3ef;
+            --bg-dark: #12100e;
+            --text-dark: #1e1b16;
+            --text-light: #f6f3ef;
+            --card-bg: #ffffff;
+            --border-color: rgba(30, 27, 22, 0.08);
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .success-container {
+            width: 100%;
+            max-width: 580px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Ambient glowing background */
+        .ambient-glow {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(184, 92, 58, 0.08) 0%, rgba(246, 243, 239, 0) 70%);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Success Animation Checkmark */
+        .icon-circle {
+            width: 76px;
+            height: 76px;
+            border-radius: 50%;
+            background: rgba(184, 92, 58, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            color: var(--accent);
+            font-size: 2.2rem;
+            animation: zoomScale 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+        }
+
+        @keyframes zoomScale {
+            0% {
+                transform: scale(0.6);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        p.message {
+            color: rgba(30, 27, 22, 0.7);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Next steps indicator list */
+        .next-steps {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30.px;
+            text-align: left;
+            border: 1px solid rgba(30, 27, 22, 0.04);
+        }
+
+        .next-steps h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .next-steps ul {
+            list-style: none;
+        }
+
+        .next-steps li {
+            font-size: 0.85rem;
+            color: rgba(30, 27, 22, 0.65);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.5;
+        }
+
+        .next-steps li:last-child {
+            margin-bottom: 0;
+        }
+
+        .next-steps li i {
+            color: var(--accent);
+            margin-top: 3px;
+            font-size: 0.75rem;
+        }
+
+        /* CTA buttons grid */
+        .cta-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 24.px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--text-light);
+            border: 1px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border-color);
+            color: var(--text-dark);
+            background-color: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(30, 27, 22, 0.03);
+            border-color: var(--text-dark);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            border: 1px solid #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+            border-color: #1da851;
+        }
+
+        .copyright {
+            margin-top: 40px;
+            font-size: 0.75rem;
+            color: rgba(30, 27, 22, 0.4);
+        }
+
+        @media (max-width: 480px) {
+            .success-container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            p.message {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="ambient-glow"></div>
+    <div class="success-container">
+        <!-- Brand logo block -->
+        <div class="icon-circle" aria-hidden="true">
+            <i class="fas fa-check"></i>
+        </div>
+
+        <h1>Thank You!<br />Your Request Is On The Right Route.</h1>
+        <p class="message" style="margin-top: 15px;">
+            We have registered your corporate mobility enquiry successfully. Our booking operators are reviewing
+            availability routes to get back to you shortly.
+        </p>
+
+        <div class="next-steps">
+            <h3><i class="fas fa-hourglass-half"></i> What happens next?</h3>
+            <ul>
+                <li>
+                    <i class="fas fa-arrow-right"></i>
+                    <span><strong>Response within 2 hours:</strong> An AST Rental executive will call or WhatsApp you
+                        with vehicle layouts and rates.</span>
+                </li>
+                <li>
+                    <i class="fas fa-arrow-right"></i>
+                    <span><strong>Custom Quotation:</strong> Option details or custom billing plans will be sent to your
+                        corporate email.</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="cta-actions">
+            <a href="index.html" class="btn btn-primary" id="successHomeBtn">
+                <i class="fas fa-home"></i> Back to Homepage
+            </a>
+
+            <a href="https://wa.me/919176263786" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"
+                id="successWhatsAppBtn">
+                <i class="fab fa-whatsapp"></i> Chat directly on WhatsApp
+            </a>
+        </div>
+
+        <p class="copyright">&copy; 2026 AST Rental. All rights reserved.</p>
+    </div>
+
+    <!-- Page load script for analytics tracking -->
+    <script src="analytics.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Track page view event
+            if (window.ASTAnalytics) {
+                window.ASTAnalytics.track('Success Page View', {
+                    referrer: document.referrer || 'direct'
+                });
+            }
+
+            // Keyboard Focus State Accessibility
+            document.getElementById('successHomeBtn').focus();
+        });
+    </script>
+</body>
+
+</html>

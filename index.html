@@ -4,12 +4,29 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Al-Shaan Travels — Premium Corporate Mobility Since 1999</title>
+    <title>AST Rental — Premium Corporate Mobility & Corporate Car Rental Chennai</title>
+    <meta name="description"
+        content="AST Rental provides premium corporate mobility, employee staff transportation, corporate car rentals, airport transfers, and outstation cabs in Chennai since 1999." />
+    <link rel="canonical" href="https://astrental.com" />
 
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://astrental.com" />
+    <meta property="og:title" content="AST Rental — Premium Corporate Mobility & Corporate Car Rental Chennai" />
+    <meta property="og:description"
+        content="AST Rental provides premium corporate mobility, employee staff transportation, corporate car rentals, airport transfers, and outstation cabs in Chennai since 1999." />
+    <meta property="og:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
+    <meta property="og:site_name" content="AST Rental" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://astrental.com" />
+    <meta property="twitter:title" content="AST Rental — Premium Corporate Mobility & Corporate Car Rental Chennai" />
+    <meta property="twitter:description"
+        content="AST Rental provides premium corporate mobility, employee staff transportation, corporate car rentals, airport transfers, and outstation cabs in Chennai since 1999." />
+    <meta property="twitter:image" content="https://astrental.com/img-src/ast-logo-primary.png" />
 
     <link rel="shortcut icon" href="img-src/ast-single-logo.png" type="image/png" />
-    <meta name="description"
-        content="27 Years of corporate transportation. Premium rental cars, airport transfers, outstation travel and staff transportation from Chennai." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -542,6 +559,8 @@
             height: 100%;
             object-fit: cover;
             z-index: 0;
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
         }
 
         .hero-overlay {
@@ -652,6 +671,36 @@
 
             50% {
                 transform: translateX(-50%) translateY(5px);
+            }
+        }
+
+
+
+        @media (max-width: 768px) {
+            .hero-overlay {
+                align-items: flex-start;
+                padding-top: 100px;
+            }
+
+            .hero-content {
+                margin-top: 0;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+                margin-top: 24px;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+                max-width: 280px;
+                justify-content: center;
+            }
+
+            .hero-scroll-indicator {
+                display: none;
             }
         }
 
@@ -992,7 +1041,7 @@
             color: #b85c3a;
         }
 
-        .service-item h4 {
+        .service-item h3 {
             font-size: 0.9rem;
             font-weight: 600;
             color: #1e1b16;
@@ -1057,6 +1106,8 @@
             align-items: center;
             width: max-content;
             animation: marquee 40s linear infinite;
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
         }
 
         @media (hover: hover) {
@@ -1107,6 +1158,28 @@
         .marquee-item img:hover {
             filter: grayscale(0%) opacity(100%);
             transform: scale(1.05);
+        }
+
+        .marquee-item img.vanta-logo {
+            transform: scale(1.9);
+            filter: grayscale(50%) opacity(90%);
+        }
+
+        @media (min-width: 768px) {
+            .marquee-item img.vanta-logo {
+                transform: scale(2.3);
+            }
+        }
+
+        .marquee-item img.vanta-logo:hover {
+            filter: grayscale(0%) opacity(100%);
+            transform: scale(2.0);
+        }
+
+        @media (min-width: 768px) {
+            .marquee-item img.vanta-logo:hover {
+                transform: scale(2.4);
+            }
         }
 
         /* ============================================================
@@ -1404,6 +1477,49 @@
             color: #1e1b16;
         }
 
+        /* Form validation & Button loading styles */
+        .form-group.has-error input,
+        .form-group.has-error select {
+            border-color: #b85c3a !important;
+            background-color: rgba(184, 92, 58, 0.05) !important;
+        }
+
+        .form-group.has-error .error-message {
+            display: block !important;
+        }
+
+        @keyframes btnSpinner {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .btn.loading {
+            position: relative;
+            color: transparent !important;
+            pointer-events: none;
+        }
+
+        .btn.loading::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            top: 50%;
+            left: 50%;
+            margin-top: -8px;
+            margin-left: -8px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: btnSpinner 0.6s linear infinite;
+        }
+
+        .btn-outline.loading::after {
+            border-top-color: #b85c3a;
+            border-color: rgba(184, 92, 58, 0.2);
+        }
+
         /* ============================================================
            RESPONSIVE TWEAKS
            ============================================================ */
@@ -1431,7 +1547,7 @@
                 font-size: 1.2rem;
             }
 
-            .service-item h4 {
+            .service-item h3 {
                 font-size: 0.75rem;
             }
 
@@ -1559,6 +1675,71 @@
             }
         }
     </style>
+
+    <!-- JSON-LD LocalBusiness & WebSite Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://astrental.com/#localbusiness",
+          "name": "AST Rental",
+          "image": "https://astrental.com/img-src/ast-logo-primary.png",
+          "url": "https://astrental.com",
+          "telephone": "+919176963786",
+          "email": "astshafi@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "No. 39, 14th Street, Sakthivel Nagar, Puzhal",
+            "addressLocality": "Chennai",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "600066",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "13.1492",
+            "longitude": "80.2078"
+          },
+          "hasMap": "https://maps.app.goo.gl/eJimE2gPqLFLBUzr8",
+          "areaServed": [
+            {
+              "@type": "AdministrativeArea",
+              "name": "Chennai"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Tamil Nadu"
+            }
+          ],
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://astrental.com/#website",
+          "url": "https://astrental.com",
+          "name": "AST Rental",
+          "publisher": {
+            "@id": "https://astrental.com/#localbusiness"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -1605,8 +1786,11 @@
     HERO
     ============================================================ -->
     <section class="hero-wrapper" id="hero" aria-label="Hero">
-        <img class="hero-image" src="img-src/ast_hero_image.png" alt="Al-Shaan Travels Premium Fleet"
-            fetchpriority="high" />
+        <picture>
+            <source media="(max-width: 768px)" srcset="img-src/hero-mobile.png" width="1000" height="1500" />
+            <img class="hero-image" src="img-src/ast_hero_image.jpg" alt="Al-Shaan Travels Premium Fleet"
+                fetchpriority="high" decoding="async" width="1920" height="1080" />
+        </picture>
 
         <div class="hero-overlay">
             <div class="hero-content">
@@ -1781,22 +1965,22 @@
             <div class="services-grid">
                 <div class="service-item">
                     <div class="icon"><i class="fas fa-car"></i></div>
-                    <h4>Rental Cars</h4>
+                    <h3>Rental Cars</h3>
                     <p>Self-drive &amp; chauffeur</p>
                 </div>
                 <div class="service-item">
                     <div class="icon"><i class="fas fa-plane-departure"></i></div>
-                    <h4>Airport Transfers</h4>
+                    <h3>Airport Transfers</h3>
                     <p>Chennai Airport &amp; beyond</p>
                 </div>
                 <div class="service-item">
                     <div class="icon"><i class="fas fa-map-marked-alt"></i></div>
-                    <h4>Outstation Travel</h4>
+                    <h3>Outstation Travel</h3>
                     <p>Inter-city &amp; long distance</p>
                 </div>
                 <div class="service-item">
                     <div class="icon"><i class="fas fa-users"></i></div>
-                    <h4>Staff Transport</h4>
+                    <h3>Staff Transport</h3>
                     <p>Corporate &amp; employee commute</p>
                 </div>
             </div>
@@ -1824,7 +2008,7 @@
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="Hi-Tech Carbon"
                             loading="lazy" width="120" height="60"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Vanta%20Bioscience%20logo.png"
-                            alt="Vanta Bioscience" loading="lazy" width="120" height="60"></div>
+                            alt="Vanta Bioscience" loading="lazy" width="120" height="60" class="vanta-logo"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="SKI Carbon"
                             loading="lazy" width="120" height="60">
                     </div>
@@ -1837,7 +2021,7 @@
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="Hi-Tech Carbon"
                             loading="lazy" width="120" height="60"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Vanta%20Bioscience%20logo.png"
-                            alt="Vanta Bioscience" loading="lazy" width="120" height="60"></div>
+                            alt="Vanta Bioscience" loading="lazy" width="120" height="60" class="vanta-logo"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="SKI Carbon"
                             loading="lazy" width="120" height="60">
                     </div>
@@ -1849,7 +2033,7 @@
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="Hi-Tech Carbon"
                             loading="lazy" width="120" height="60"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Vanta%20Bioscience%20logo.png"
-                            alt="Vanta Bioscience" loading="lazy" width="120" height="60"></div>
+                            alt="Vanta Bioscience" loading="lazy" width="120" height="60" class="vanta-logo"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="SKI Carbon"
                             loading="lazy" width="120" height="60">
                     </div>
@@ -1861,7 +2045,7 @@
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="Hi-Tech Carbon"
                             loading="lazy" width="120" height="60"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Vanta%20Bioscience%20logo.png"
-                            alt="Vanta Bioscience" loading="lazy" width="120" height="60"></div>
+                            alt="Vanta Bioscience" loading="lazy" width="120" height="60" class="vanta-logo"></div>
                     <div class="marquee-item"><img src="img-src/Logo-src/Birla%20Carbon%20logo.jpg" alt="SKI Carbon"
                             loading="lazy" width="120" height="60">
                     </div>
@@ -1961,6 +2145,12 @@
                 <a href="https://wa.me/919176263786" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>
                     WhatsApp</a>
             </div>
+            <div class="footer-legal"
+                style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px; font-size: 0.75rem; color: rgba(246, 243, 239, 0.5);">
+                <a href="privacy-policy.html" style="color: inherit; text-decoration: none; margin-right: 15px;">Privacy
+                    Policy</a>
+                <a href="terms.html" style="color: inherit; text-decoration: none;">Terms &amp; Conditions</a>
+            </div>
         </div>
     </footer>
 
@@ -1974,24 +2164,44 @@
             <p class="sub" id="modalSub">Tell us about your trip and we'll get back to you.</p>
             <form id="enquiryForm" novalidate>
                 <input type="hidden" id="enqVehicle" value="Sedan" />
-                <div class="form-group">
-                    <label for="enqPassengers">Number of Passengers</label>
-                    <select id="enqPassengers">
-                        <option value="1–4">1–4</option>
-                        <option value="5–7">5–7</option>
-                        <option value="8–12">8–12</option>
-                        <option value="12+">12+</option>
-                        <option value="Specific Your Requirement">Specific Your Requirement</option>
-                    </select>
+
+                <div class="form-row">
+                    <div class="form-group" id="enqNameGroup">
+                        <label for="enqName">Name <span style="color:#b85c3a;">*</span></label>
+                        <input type="text" id="enqName" placeholder="Your Name" required />
+                        <div class="error-message"
+                            style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">Please enter your
+                            name.</div>
+                    </div>
+                    <div class="form-group" id="enqPhoneGroup">
+                        <label for="enqPhone">Phone Number <span style="color:#b85c3a;">*</span></label>
+                        <input type="tel" id="enqPhone" placeholder="10-digit Mobile" required />
+                        <div class="error-message"
+                            style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">Please enter a valid
+                            10-digit mobile number.</div>
+                    </div>
                 </div>
-                <div class="form-group">
-                    <label for="enqTripType">Trip Type</label>
-                    <select id="enqTripType">
-                        <option value="Local">Local</option>
-                        <option value="Airport">Airport</option>
-                        <option value="Outstation">Outstation</option>
-                        <option value="Staff Transport">Staff Transport</option>
-                    </select>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="enqPassengers">Number of Passengers</label>
+                        <select id="enqPassengers">
+                            <option value="1–4">1–4</option>
+                            <option value="5–7">5–7</option>
+                            <option value="8–12">8–12</option>
+                            <option value="12+">12+</option>
+                            <option value="Specific Your Requirement">Specific Your Requirement</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="enqTripType">Trip Type</label>
+                        <select id="enqTripType">
+                            <option value="Local">Local</option>
+                            <option value="Airport">Airport</option>
+                            <option value="Outstation">Outstation</option>
+                            <option value="Staff Transport">Staff Transport</option>
+                        </select>
+                    </div>
                 </div>
                 <div class="form-row">
                     <div class="form-group">
@@ -2013,6 +2223,21 @@
                         <input type="time" id="enqTime" />
                     </div>
                 </div>
+
+                <div class="form-group" id="enqConsentGroup" style="margin-top: 10px; margin-bottom: 20px;">
+                    <label
+                        style="display: flex; align-items: flex-start; gap: 8px; font-weight: normal; font-size: 0.75rem; cursor: pointer; color: rgba(30, 27, 22, 0.7);">
+                        <input type="checkbox" id="enqConsent" required style="margin-top: 2px;" />
+                        <span>I agree to the <a href="terms.html" target="_blank"
+                                style="color: #b85c3a; text-decoration: underline;">Terms &amp; Conditions</a> and <a
+                                href="privacy-policy.html" target="_blank"
+                                style="color: #b85c3a; text-decoration: underline;">Privacy Policy</a>, and consent to
+                            being contacted.</span>
+                    </label>
+                    <div class="error-message" style="display:none; color:#b85c3a; font-size:0.75rem; margin-top:2px;">
+                        You must accept the terms.</div>
+                </div>
+
                 <div class="modal-actions">
                     <button type="button" class="btn btn-email" id="modalEmailBtn">
                         <i class="fas fa-envelope"></i> Send Email Enquiry
@@ -2116,7 +2341,64 @@
             if (e.target === modal) closeModal();
         });
 
+        function valName(val) {
+            return val.trim().length > 0;
+        }
+
+        function valPhone(val) {
+            const cleaned = val.replace(/[\s\-\(\)]/g, '');
+            return /^\d{10}$/.test(cleaned);
+        }
+
+        function handleValidation(elementInp, groupEl, validatorFn) {
+            const isValid = validatorFn(elementInp.value);
+            if (isValid) {
+                groupEl.classList.remove('has-error');
+            } else {
+                groupEl.classList.add('has-error');
+            }
+            return isValid;
+        }
+
+        function validateEnquiryForm() {
+            const nameEl = document.getElementById('enqName');
+            const nameGrp = document.getElementById('enqNameGroup');
+            const phoneEl = document.getElementById('enqPhone');
+            const phoneGrp = document.getElementById('enqPhoneGroup');
+            const consentEl = document.getElementById('enqConsent');
+            const consentGrp = document.getElementById('enqConsentGroup');
+
+            const isNameOk = handleValidation(nameEl, nameGrp, valName);
+            const isPhoneOk = handleValidation(phoneEl, phoneGrp, valPhone);
+
+            const isConsentOk = consentEl.checked;
+            if (isConsentOk) {
+                consentGrp.classList.remove('has-error');
+            } else {
+                consentGrp.classList.add('has-error');
+            }
+
+            return isNameOk && isPhoneOk && isConsentOk;
+        }
+
+        // Live validation listeners
+        document.getElementById('enqName').addEventListener('input', function () {
+            handleValidation(this, document.getElementById('enqNameGroup'), valName);
+        });
+        document.getElementById('enqPhone').addEventListener('input', function () {
+            handleValidation(this, document.getElementById('enqPhoneGroup'), valPhone);
+        });
+        document.getElementById('enqConsent').addEventListener('change', function () {
+            if (this.checked) {
+                document.getElementById('enqConsentGroup').classList.remove('has-error');
+            } else {
+                document.getElementById('enqConsentGroup').classList.add('has-error');
+            }
+        });
+
         function buildEnquiryText() {
+            const name = document.getElementById('enqName').value || 'Not specified';
+            const phone = document.getElementById('enqPhone').value || 'Not specified';
             const vehicle = enqVehicle.value || 'Sedan';
             const passengers = enqPassengers.value || '1–4';
             const tripType = enqTripType.value || 'Local';
@@ -2125,6 +2407,8 @@
             const date = enqDate.value || 'Not specified';
             const time = enqTime.value || 'Not specified';
             return [
+                `Name: ${name}`,
+                `Phone: ${phone}`,
                 `Vehicle: ${vehicle}`,
                 `Passengers: ${passengers}`,
                 `Trip Type: ${tripType}`,
@@ -2136,29 +2420,59 @@
         }
 
         function buildEmailBody() {
-            return `Hello Al-Shaan Travels,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
+            return `Hello AST Rental,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
         }
 
         function buildWhatsAppBody() {
-            return `Hi Al-Shaan Travels,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
+            return `Hi AST Rental,\n\nI would like to enquire about:\n\n${buildEnquiryText()}\n\nPlease share availability and pricing.\n\nThank you.`;
         }
 
-        modalEmailBtn.addEventListener('click', () => {
-            const subject = `Vehicle Enquiry — Al-Shaan Travels (${enqVehicle.value})`;
-            const body = buildEmailBody();
-            window.openAlShaanMail({
-                subject: subject,
-                body: body
+        function processInteractiveSubmit(btn, onTriggerFn) {
+            if (!validateEnquiryForm()) {
+                return;
+            }
+
+            // Show Loading State
+            btn.classList.add('loading');
+            btn.disabled = true;
+
+            // Track conversion event
+            if (window.ASTAnalytics) {
+                window.ASTAnalytics.track('Quote Form Submission', {
+                    vehicle: enqVehicle.value,
+                    tripType: enqTripType.value,
+                    passengers: enqPassengers.value
+                });
+            }
+
+            setTimeout(() => {
+                onTriggerFn();
+
+                // Redirect parent screen, keeping tab routing clean
+                setTimeout(() => {
+                    window.location.href = 'success.html';
+                }, 800);
+            }, 1000);
+        }
+
+        modalEmailBtn.addEventListener('click', (e) => {
+            processInteractiveSubmit(modalEmailBtn, () => {
+                const subject = `Vehicle Enquiry — AST Rental (${enqVehicle.value})`;
+                const body = buildEmailBody();
+                window.openAlShaanMail({
+                    subject: subject,
+                    body: body
+                });
             });
-            closeModal();
         });
 
-        modalWhatsAppBtn.addEventListener('click', () => {
-            const body = buildWhatsAppBody();
-            const phone = '919176263786'; // Primary number fixed
-            const url = `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
-            window.open(url, '_blank');
-            closeModal();
+        modalWhatsAppBtn.addEventListener('click', (e) => {
+            processInteractiveSubmit(modalWhatsAppBtn, () => {
+                const body = buildWhatsAppBody();
+                const phone = '919176263786';
+                const url = `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
+                window.open(url, '_blank');
+            });
         });
 
         // Direct contact buttons (professional style)
@@ -2220,6 +2534,8 @@
         });
     </script>
 
+    <script src="analytics.js" defer></script>
+
     <!-- ast-loader-script -->
     <script>
         window.addEventListener('load', function () {
@@ -2229,6 +2545,14 @@
                 setTimeout(function () { loader.remove(); }, 600);
             }
         });
+
+        // Query param validation check
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('quote') === 'true') {
+            setTimeout(() => {
+                if (typeof openModal === 'function') openModal('Executive Fleet');
+            }, 600);
+        }
     </script>
 </body>
 
