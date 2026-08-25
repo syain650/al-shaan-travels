@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "https://www.astrental.com/:path*",
+      "destination": "https://astrental.com/:path*",
+      "permanent": true
+    }
+  ]
 }

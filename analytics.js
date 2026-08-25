@@ -78,5 +78,5 @@
     });
 
     window.ASTAnalytics = ASTAnalytics;
-    console.log('✦ AST Rental — Analytics converter module active');
+    console.log('✦ Al Shaan Travels — Analytics converter module active');
 })();

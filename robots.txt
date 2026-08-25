@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+Disallow: /success
+
 Sitemap: https://astrental.com/sitemap.xml
